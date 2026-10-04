@@ -65,5 +65,5 @@ pkill -x FinderExt; rm -rf /Applications/FinderExt.app
 ## 开发
 
 - 工程由 `project.yml`（XcodeGen）生成，`FinderExt.xcodeproj` 不入库，改完配置执行 `xcodegen generate`
-- 两个 target 均为本地自用配置：非沙盒、ad-hoc 签名，无需开发者账号
+- 签名使用钥匙串里的 Apple Development 证书（固定身份）。**不要改回 ad-hoc**——TCC 授权（「控制 Finder」等）绑定签名身份，ad-hoc 每次构建指纹都变，授权会反复失效弹窗；固定证书则跨构建持久
 - 源码：`App/`（宿主）、`Extension/`（Finder 扩展）

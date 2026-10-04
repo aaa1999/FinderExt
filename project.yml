@@ -9,8 +9,8 @@ settings:
   base:
     SWIFT_VERSION: "5"
     CODE_SIGN_STYLE: Manual
-    CODE_SIGN_IDENTITY: "-"
-    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_IDENTITY: "Apple Development: forever_llwwcc@163.com (V9932RY2QX)"
+    DEVELOPMENT_TEAM: "5YARTR3T29"
     ENABLE_HARDENED_RUNTIME: "NO"
 
 targets:
